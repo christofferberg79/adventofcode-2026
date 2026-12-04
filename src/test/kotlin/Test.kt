@@ -25,4 +25,13 @@ class Test {
         assertEquals(103, Day2("roygbvroygbvroygbv").part2())
         assertEquals(5833, Day2(Input("day2").oneLine()).part2())
     }
+
+    @Test
+    fun day3() {
+        assertEquals(5, Day3(Input("day3_ex1")).part1())
+        assertEquals(340, Day3(Input("day3")).part1())
+        assertEquals(6, Day3(Input("day3_ex1")).part2())
+        assertEquals(5, Day3(Input("day3_ex2")).part2())
+        assertEquals(1353, Day3(Input("day3")).part2())
+    }
 }
