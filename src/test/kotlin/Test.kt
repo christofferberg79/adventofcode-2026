@@ -11,4 +11,18 @@ class Test {
         assertEquals(193050, Day1(Input("day1_ex1")).part2())
         assertEquals(305154080, Day1(Input("day1")).part2())
     }
+
+    @Test
+    fun day2() {
+        assertEquals(16, Day2("obbvb").part1())
+        assertEquals(11, Day2("roygbv").part1())
+        assertEquals(30, Day2("vbgyor").part1())
+        assertEquals(35, Day2("vvvvvv").part1())
+        assertEquals(3559, Day2(Input("day2").oneLine()).part1())
+        assertEquals(32, Day2("rybryb").part2())
+        assertEquals(33, Day2("vrvbvg").part2())
+        assertEquals(55, Day2("groovyyoyo").part2())
+        assertEquals(103, Day2("roygbvroygbvroygbv").part2())
+        assertEquals(5833, Day2(Input("day2").oneLine()).part2())
+    }
 }
