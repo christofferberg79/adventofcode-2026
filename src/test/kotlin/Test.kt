@@ -50,4 +50,12 @@ class Test {
         assertEquals(35332647, Day5(Input("day5_ex1")).part2())
         assertEquals(41088027, Day5(Input("day5")).part2())
     }
+
+    @Test
+    fun day6() {
+        assertEquals(6, Day6(Input("day6_ex1")).part1())
+        assertEquals(1024, Day6(Input("day6")).part1())
+        assertEquals("12,22", Day6(Input("day6_ex1")).part2("11,20;10,22;12,20", 7))
+        assertEquals("34,52", Day6(Input("day6")).part2("47,30;29,59;56,35", 2026))
+    }
 }
