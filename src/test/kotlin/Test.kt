@@ -63,7 +63,8 @@ class Test {
     fun day7() {
         assertEquals("10185,13797", Day7(Input("day7_ex1")).part1())
         assertEquals("10364,15127", Day7(Input("day7")).part1())
-        assertEquals(0, Day7(Input("day7_ex1")).part2())
-        assertEquals(0, Day7(Input("day7")).part2())
+        assertEquals("10185,13797", Day7(Input("day7_ex1")).part2("SHOVEL"))
+        assertEquals("10364,15127", Day7(Input("day7")).part2("SHOVEL"))
+        assertEquals("0,0", Day7(Input("day7")).part2("X"))
     }
 }
