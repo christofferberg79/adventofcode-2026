@@ -81,7 +81,8 @@ class Test {
         assertEquals(290521, Day9(Input("day9_ex1")).part1())
         assertEquals(1853455, Day9(Input("day9_ex2")).part1())
         assertEquals(7987168531, Day9(Input("day9")).part1())
-        assertEquals(0, Day9(Input("day9_ex1")).part2())
-        assertEquals(0, Day9(Input("day9")).part2())
+        assertEquals(662985, Day9(Input("day9_ex1")).part2())
+        assertEquals(2663193, Day9(Input("day9_ex2")).part2())
+//        assertEquals(0, Day9(Input("day9")).part2())
     }
 }
