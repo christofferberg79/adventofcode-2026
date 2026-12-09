@@ -1,4 +1,4 @@
-package cberg.aoc2025
+package cberg.aoc2026
 
 class Day4(private val input: Input) {
 
