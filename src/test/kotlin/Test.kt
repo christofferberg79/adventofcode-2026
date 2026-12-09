@@ -74,4 +74,14 @@ class Test {
         assertEquals("edebcaac", Day8(Input("day8_ex1")).part2())
         assertEquals("dmbqrvrdmbqhvwrd", Day8(Input("day8")).part2())
     }
+
+    @Test
+    fun day9() {
+        assertEquals(50104, Day9(Input("day9_ex0")).part1())
+        assertEquals(290521, Day9(Input("day9_ex1")).part1())
+        assertEquals(1853455, Day9(Input("day9_ex2")).part1())
+        assertEquals(7987168531, Day9(Input("day9")).part1())
+        assertEquals(0, Day9(Input("day9_ex1")).part2())
+        assertEquals(0, Day9(Input("day9")).part2())
+    }
 }
