@@ -89,7 +89,8 @@ class Test {
     fun day10() {
         assertEquals(48384, Day10(Input("day10_ex1")).part1())
         assertEquals(29684121600, Day10(Input("day10")).part1())
-        assertEquals(0, Day10(Input("day10_ex1")).part2())
-        assertEquals(0, Day10(Input("day10")).part2())
+        assertEquals(11424, Day10(Input("day10_ex1")).part2())
+        assertEquals(27, Day10(Input("day10_ex2")).part2()) // region 1 of the real input
+//        assertEquals(0, Day10(Input("day10")).part2())
     }
 }

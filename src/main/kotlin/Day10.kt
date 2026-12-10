@@ -29,6 +29,36 @@ class Day10(private val input: Input) {
         error("couldn't find shelter")
     }
 
-    fun part2() = 0
+    fun part2() = input.lines().split { it.isEmpty() }.map { it.toCharGrid() }
+        .map { grid -> solve2(grid) }
+        .reduce(Long::times)
 
+    private fun solve2(grid: CharGrid): Long {
+        val shelters = grid.positionsOf('S').sortedBy { it.x }
+        val robots = grid.positionsOf('@').sortedBy { it.x }
+
+        val todo = mutableMapOf(robots to 0L)
+        val done = mutableSetOf<List<Vector>>()
+
+        while (todo.isNotEmpty()) {
+            val (robots, steps) = todo.minBy { it.value }
+            todo -= robots
+
+            if (robots == shelters) {
+                return steps
+            }
+
+            done += robots
+
+            for (dir in Dir.nesw) {
+                val next =
+                    robots.map { robot -> (robot + dir).let { candidate -> if (grid[candidate] != '#') candidate else robot } }
+                if (next !in done && next !in todo) {
+                    todo += next to steps + 1
+                }
+            }
+        }
+
+        error("couldn't find shelter")
+    }
 }
