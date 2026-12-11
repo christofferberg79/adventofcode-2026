@@ -16,5 +16,30 @@ class Day11(private val input: Input) {
         }
     }
 
-    fun part2() = 0
+    fun part2() = input.lines().reversed().fold(setOf(2026L)) { accs, line ->
+        buildSet {
+            val parts = line.split(" ")
+            for (acc in accs) {
+                val maybe = if (parts[3] == "+") {
+                    acc - parts[4].toLong()
+                } else {
+                    parts[2].toLong() - acc
+                }
+                if (parts.size >= 9) {
+                    if (parts[7] == "<" && acc >= parts[8].toLong() ||
+                        parts[7] == ">" && acc <= parts[8].toLong()
+                    ) {
+                        add(acc)
+                    }
+                    if (parts[7] == "<" && maybe < parts[8].toLong() ||
+                        parts[7] == ">" && maybe > parts[8].toLong()
+                    ) {
+                        add(maybe)
+                    }
+                } else {
+                    add(maybe)
+                }
+            }
+        }
+    }.size
 }
