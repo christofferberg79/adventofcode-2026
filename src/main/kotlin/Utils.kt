@@ -26,6 +26,8 @@ object Dir {
     val nesw = listOf(N, E, S, W)
 }
 
+val Vector.adjacents get() = Dir.nesw.map { this + it }
+
 typealias Grid<E> = List<MutableList<E>>
 typealias CharGrid = Grid<Char>
 
